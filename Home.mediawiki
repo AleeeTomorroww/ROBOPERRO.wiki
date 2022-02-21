@@ -1,0 +1,9 @@
+Welcome to the ROBOPERRO wiki!
+Som en Marc, en Pol, n'Alejandra i en Pepe, i el nostre projecte constarà d'un gos electrònic que serà controlat via un control Bluetooth. Ens va servir d'inspiració el "RoboPerro"1 d'en Shin Chan, el gos d'en Rick i Morty, Snuffles4, els vídeos de "BattleBots"3, el nostre amor pels gossos i la violència entre ells.
+
+La idea del projecte neix quan, al laboratori de tecno, se'ns diu que hem de fer un treball, què volguéssim, que permetés a tots els integrants del grup treballar. Així mateix, decidírem el que faríem perquè creiem que a) els gossos són genials b) fer un gos-robot ens donaria b.1) treball a tots b.2) coneixements nous.
+
+Seguidament, vam pensar "¿què ens farà falta?" i vam decidir fer servir (a més de la placa ArduinoOne com a "central") diferencials que muntarem amb engranatges, un component que ens serveixi com connector Bluetooth (un pel "controller" i un altre pel Roboperro), una botonera i joystick pel controller, rodes, la carcassa del Roboperro i el controller seran fets en 3D.
+
+També haurem d'anar amb compte a l'hora de fer les carcasses del gos i del controller, ja que s'haurà de fer de manera que es pugui obrir i tancar per poder-ne posar-hi a dins tota l'electrònica per tal que el gos i el controller funcionin.
+
